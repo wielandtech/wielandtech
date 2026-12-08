@@ -50,6 +50,7 @@
 | Name | Description |
 |------|-------------|
 | [🛰️ **w/warn-scraper-v2**](https://github.com/wielandtech/warn_scraper_v2) | AI-assisted WARN layoff-notice scraper. Self-healing per-state parsers — a Claude Agent SDK loop opens a PR when a state site reformats — plus LLM + public-source enrichment. 46 states live in K3s. |
+| [💡 **Idea to Loan**](https://ideatoloan.com) | Have a million dollar idea? Take it to the bank! Describe a business idea, get a free AI check, and for $5 a researched draft loan proposal with sources, as PDF or Word. FastAPI, Postgres, Claude and Stripe on K3s. |
 | [🏠 **w/lab**](https://github.com/wielandtech/w_lab) | My Kubernetes homelab: more expensive and less reliable than the cloud, but way more fun! |
 | [🔒 **w/nginx-proxy**](https://github.com/wielandtech/w_nginx_proxy) | NGINX reverse proxy that routes traffic to my homelab while keeping my IP private |
 | [🔗 **w/images**](https://wielandtech.com/images) | A social photo-sharing platform with smart caching and custom image processing |
